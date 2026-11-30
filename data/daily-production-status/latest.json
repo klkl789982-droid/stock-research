@@ -10,13 +10,13 @@
   "freshnessStatus": "fresh",
   "freshnessReason": "sameReferenceDate",
   "runStatus": "NO_NEW_OFFICIAL_EOD",
-  "updatedAt": "2026-11-30T06:11:15.195Z",
-  "lastAttemptAt": "2026-11-30T06:11:15.195Z",
+  "updatedAt": "2026-11-30T06:41:23.345Z",
+  "lastAttemptAt": "2026-11-30T06:41:23.345Z",
   "lastAutomaticRunAt": "2026-11-28T00:33:16.694Z",
   "lastSuccessAt": "2026-11-30T04:19:47.872Z",
   "lastOfficialEodDate": "2026-11-27",
   "lastKnownOfficialEodDate": "2026-11-27",
-  "lastSourceCheckAt": "2026-11-30T06:11:15.195Z",
+  "lastSourceCheckAt": "2026-11-30T06:41:23.345Z",
   "latestCollectedReferenceDate": "2026-11-27",
   "latestValidatedReferenceDate": "2026-11-27",
   "sourceStatus": "NO_NEW_DATA",
@@ -35,8 +35,8 @@
       "source": "공공데이터포털",
       "operation": "getStockPriceInfoLatestProbe",
       "referenceDate": "2026-11-27",
-      "requestedAt": "2026-11-30T06:11:11.071Z",
-      "observedAt": "2026-11-30T06:11:15.109Z",
+      "requestedAt": "2026-11-30T06:41:18.692Z",
+      "observedAt": "2026-11-30T06:41:23.248Z",
       "sourceTimestamp": "20261127",
       "sourceTimestampSemantics": "marketDateBasDt",
       "minObservedBasDt": "20261127",
@@ -50,5 +50,5 @@
       "outcome": "success"
     }
   ],
-  "contentHash": "3aac1bd6416f95796a8d06ca3307ed277200b3f8ef0aff46bb69d25890f046aa"
+  "contentHash": "e1fbd9283d0efb25e6b5b0fc491da3c52b918ed4b75957452c16b3fe9e358b63"
 }
