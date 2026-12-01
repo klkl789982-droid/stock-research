@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "dataset": "daily-outcome-coverage",
   "signalDate": "2026-10-12",
-  "coverageAsOfDate": "2026-11-27",
+  "coverageAsOfDate": "2026-11-30",
   "sourceSnapshotHash": "9e455efbdba1d45b77bd390644dafead75d3d573a689fa087a8dbc45e17dcc16",
   "trackingUniverse": {
     "count": 553,
     "codesHash": "3672e61b8593b2dbebb3e36babd5e0f333a7a33992ea30f9c2f15655e30b3d68"
   },
-  "calendarMaximumCheckedDate": "2026-11-27",
+  "calendarMaximumCheckedDate": "2026-11-30",
   "calendarEvidence": {
     "contentHash": "a91d73571932bcc8beca5180a3525afbdfcd20c26ee7256425e2204bfe0b8109",
     "derivedDateCount": 1
@@ -25475,5 +25475,5 @@
       }
     }
   ],
-  "contentHash": "2c9cc1068196d948ec1542031382532582215a893d745f40cc0e21019a74d48c"
+  "contentHash": "77e8755561e547d116a49a5c56d0e666425238db06112a711e792c5fb1a741a2"
 }
