@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "dataset": "model-maturity-coverage-report",
-  "coverageAsOfDate": "2026-11-30",
+  "coverageAsOfDate": "2026-12-01",
   "observationDefinition": "one ranked ticker in one model snapshot on one signalDate; repeated tickers on different signal dates are independent observations",
   "coverageSource": "daily-outcome-coverage",
   "models": {
@@ -10,11 +10,11 @@
       "selectionDefinition": "finiteScoreAndIntegerRank",
       "horizons": {
         "1D": {
-          "totalSignals": 22926,
-          "MATURE": 21862,
+          "totalSignals": 23436,
+          "MATURE": 22372,
           "PENDING": 510,
           "DATA_MISSING": 554,
-          "matureRate": 95.359,
+          "matureRate": 95.46,
           "dataMissingReasons": {
             "targetDateNotReturned": 188,
             "requestHttp": 365,
@@ -22,11 +22,11 @@
           }
         },
         "5D": {
-          "totalSignals": 22926,
-          "MATURE": 18806,
+          "totalSignals": 23436,
+          "MATURE": 19316,
           "PENDING": 2550,
           "DATA_MISSING": 1570,
-          "matureRate": 82.0291,
+          "matureRate": 82.4202,
           "dataMissingReasons": {
             "calendarunchecked": 553,
             "calendarMissing": 1016,
@@ -34,11 +34,11 @@
           }
         },
         "20D": {
-          "totalSignals": 22926,
-          "MATURE": 11181,
-          "PENDING": 10175,
+          "totalSignals": 23436,
+          "MATURE": 11690,
+          "PENDING": 10176,
           "DATA_MISSING": 1570,
-          "matureRate": 48.77,
+          "matureRate": 49.8805,
           "dataMissingReasons": {
             "calendarunchecked": 553,
             "calendarMissing": 1016,
@@ -46,9 +46,9 @@
           }
         },
         "60D": {
-          "totalSignals": 22926,
+          "totalSignals": 23436,
           "MATURE": 0,
-          "PENDING": 21357,
+          "PENDING": 21867,
           "DATA_MISSING": 1569,
           "matureRate": 0,
           "dataMissingReasons": {
@@ -63,41 +63,41 @@
       "selectionDefinition": "finiteScoreAndIntegerRank",
       "horizons": {
         "1D": {
-          "totalSignals": 22373,
-          "MATURE": 21862,
+          "totalSignals": 22883,
+          "MATURE": 22372,
           "PENDING": 510,
           "DATA_MISSING": 1,
-          "matureRate": 97.716,
+          "matureRate": 97.7669,
           "dataMissingReasons": {
             "symbolNotExecutable": 1
           }
         },
         "5D": {
-          "totalSignals": 22373,
-          "MATURE": 18806,
+          "totalSignals": 22883,
+          "MATURE": 19316,
           "PENDING": 2550,
           "DATA_MISSING": 1017,
-          "matureRate": 84.0567,
+          "matureRate": 84.412,
           "dataMissingReasons": {
             "calendarMissing": 1016,
             "symbolNotExecutable": 1
           }
         },
         "20D": {
-          "totalSignals": 22373,
-          "MATURE": 11181,
-          "PENDING": 10175,
+          "totalSignals": 22883,
+          "MATURE": 11690,
+          "PENDING": 10176,
           "DATA_MISSING": 1017,
-          "matureRate": 49.9754,
+          "matureRate": 51.086,
           "dataMissingReasons": {
             "calendarMissing": 1016,
             "symbolNotExecutable": 1
           }
         },
         "60D": {
-          "totalSignals": 22373,
+          "totalSignals": 22883,
           "MATURE": 0,
-          "PENDING": 21357,
+          "PENDING": 21867,
           "DATA_MISSING": 1016,
           "matureRate": 0,
           "dataMissingReasons": {
@@ -111,11 +111,11 @@
       "selectionDefinition": "finiteScoreAndIntegerRank",
       "horizons": {
         "1D": {
-          "totalSignals": 22926,
-          "MATURE": 21862,
+          "totalSignals": 23436,
+          "MATURE": 22372,
           "PENDING": 510,
           "DATA_MISSING": 554,
-          "matureRate": 95.359,
+          "matureRate": 95.46,
           "dataMissingReasons": {
             "targetDateNotReturned": 188,
             "requestHttp": 365,
@@ -123,11 +123,11 @@
           }
         },
         "5D": {
-          "totalSignals": 22926,
-          "MATURE": 18806,
+          "totalSignals": 23436,
+          "MATURE": 19316,
           "PENDING": 2550,
           "DATA_MISSING": 1570,
-          "matureRate": 82.0291,
+          "matureRate": 82.4202,
           "dataMissingReasons": {
             "calendarunchecked": 553,
             "calendarMissing": 1016,
@@ -135,11 +135,11 @@
           }
         },
         "20D": {
-          "totalSignals": 22926,
-          "MATURE": 11181,
-          "PENDING": 10175,
+          "totalSignals": 23436,
+          "MATURE": 11690,
+          "PENDING": 10176,
           "DATA_MISSING": 1570,
-          "matureRate": 48.77,
+          "matureRate": 49.8805,
           "dataMissingReasons": {
             "calendarunchecked": 553,
             "calendarMissing": 1016,
@@ -147,9 +147,9 @@
           }
         },
         "60D": {
-          "totalSignals": 22926,
+          "totalSignals": 23436,
           "MATURE": 0,
-          "PENDING": 21357,
+          "PENDING": 21867,
           "DATA_MISSING": 1569,
           "matureRate": 0,
           "dataMissingReasons": {
@@ -164,11 +164,11 @@
       "selectionDefinition": "finiteScoreAndIntegerRank",
       "horizons": {
         "1D": {
-          "totalSignals": 23581,
-          "MATURE": 22503,
+          "totalSignals": 24105,
+          "MATURE": 23027,
           "PENDING": 524,
           "DATA_MISSING": 554,
-          "matureRate": 95.4285,
+          "matureRate": 95.5279,
           "dataMissingReasons": {
             "targetDateNotReturned": 188,
             "requestHttp": 365,
@@ -176,11 +176,11 @@
           }
         },
         "5D": {
-          "totalSignals": 23581,
-          "MATURE": 19361,
+          "totalSignals": 24105,
+          "MATURE": 19885,
           "PENDING": 2620,
           "DATA_MISSING": 1600,
-          "matureRate": 82.1042,
+          "matureRate": 82.4933,
           "dataMissingReasons": {
             "calendarunchecked": 553,
             "calendarMissing": 1046,
@@ -188,11 +188,11 @@
           }
         },
         "20D": {
-          "totalSignals": 23581,
-          "MATURE": 11511,
+          "totalSignals": 24105,
+          "MATURE": 12035,
           "PENDING": 10470,
           "DATA_MISSING": 1600,
-          "matureRate": 48.8147,
+          "matureRate": 49.9274,
           "dataMissingReasons": {
             "calendarunchecked": 553,
             "calendarMissing": 1046,
@@ -200,9 +200,9 @@
           }
         },
         "60D": {
-          "totalSignals": 23581,
+          "totalSignals": 24105,
           "MATURE": 0,
-          "PENDING": 21982,
+          "PENDING": 22506,
           "DATA_MISSING": 1599,
           "matureRate": 0,
           "dataMissingReasons": {
@@ -217,11 +217,11 @@
       "selectionDefinition": "finiteScoreAndIntegerRank",
       "horizons": {
         "1D": {
-          "totalSignals": 22926,
-          "MATURE": 21862,
+          "totalSignals": 23436,
+          "MATURE": 22372,
           "PENDING": 510,
           "DATA_MISSING": 554,
-          "matureRate": 95.359,
+          "matureRate": 95.46,
           "dataMissingReasons": {
             "targetDateNotReturned": 188,
             "requestHttp": 365,
@@ -229,11 +229,11 @@
           }
         },
         "5D": {
-          "totalSignals": 22926,
-          "MATURE": 18806,
+          "totalSignals": 23436,
+          "MATURE": 19316,
           "PENDING": 2550,
           "DATA_MISSING": 1570,
-          "matureRate": 82.0291,
+          "matureRate": 82.4202,
           "dataMissingReasons": {
             "calendarunchecked": 553,
             "calendarMissing": 1016,
@@ -241,11 +241,11 @@
           }
         },
         "20D": {
-          "totalSignals": 22926,
-          "MATURE": 11181,
-          "PENDING": 10175,
+          "totalSignals": 23436,
+          "MATURE": 11690,
+          "PENDING": 10176,
           "DATA_MISSING": 1570,
-          "matureRate": 48.77,
+          "matureRate": 49.8805,
           "dataMissingReasons": {
             "calendarunchecked": 553,
             "calendarMissing": 1016,
@@ -253,9 +253,9 @@
           }
         },
         "60D": {
-          "totalSignals": 22926,
+          "totalSignals": 23436,
           "MATURE": 0,
-          "PENDING": 21357,
+          "PENDING": 21867,
           "DATA_MISSING": 1569,
           "matureRate": 0,
           "dataMissingReasons": {
@@ -269,184 +269,188 @@
   "sourceCoverageArtifacts": [
     {
       "signalDate": "2026-08-13",
-      "contentHash": "86e30afa7e5c6f531cb49129d201c3e033b844468e3da27ce47d0d9f95839633"
+      "contentHash": "b29115f6259f87ff62c5f0b4ec890238ccc3ad02930115e3d0d55b66a42464bc"
     },
     {
       "signalDate": "2026-09-22",
-      "contentHash": "1e7b725bd60c95266899a0b941305f402e5707e8cbf6c2b9fa87d0cd70066fcc"
+      "contentHash": "5c75099c38c70c9914d9e8cfb2340727d6468100589395604856c715e0de9b8b"
     },
     {
       "signalDate": "2026-09-28",
-      "contentHash": "e48f791330ceadf7be4fe743ff096b4f2b75a6e0ed73c9171ce3faf0e28c5bf5"
+      "contentHash": "1e321f8e9a9b90d1f35a79fc0970a4ad240c86343e0b6c674c4cb1adef562010"
     },
     {
       "signalDate": "2026-09-30",
-      "contentHash": "70faaaba205fd48c6da47ae6dffa703f26e2b7684d94a293527bd2bf317ab334"
+      "contentHash": "5a85b47ca77f502a3e6137f2127c92226772593e809aa884b3cf7d859b9c7697"
     },
     {
       "signalDate": "2026-10-01",
-      "contentHash": "1d0f8d6b5346ac9d44b6f4e6f1371d39b0b56bfdac0c38048578b0e3f97be6b5"
+      "contentHash": "2c8d3aa86f8c35f2f2ff0798008dc2a87758632b229c610c9f6cb1aaac0f75cd"
     },
     {
       "signalDate": "2026-10-02",
-      "contentHash": "6286f28e658fb2a4011f231ddd8167b0a2de751ffbd9e6c76dd668a9d1622d37"
+      "contentHash": "02543d11ed89ab2317df8a7b2f4eb0efff143f64b3a7e332a5915fa0e846f397"
     },
     {
       "signalDate": "2026-10-06",
-      "contentHash": "353ca14b303c232c8f16da3dfd92881d2ef1174674d59603ad435a3427528f20"
+      "contentHash": "3abd97fc0a97f36276d67ac73d7c7dcc3934dcaaa43db8063efd0b455aa443f6"
     },
     {
       "signalDate": "2026-10-07",
-      "contentHash": "e021bae36969c355bd407b84d2f9c36625c4990b9fae380fa5968a3b860a1895"
+      "contentHash": "90352c84ea5904e0ac62fd671a1a9679c986bc88b334f4dfdfc69a653f9eaad1"
     },
     {
       "signalDate": "2026-10-08",
-      "contentHash": "2131a9e7f5d0a91439705fea11c02410df4732e77f9666c1cca3da69f5f85af0"
+      "contentHash": "521b01f05f2e544c3fb8720d62490d45d2e5693e0cf9e61d8be35e1875b646d9"
     },
     {
       "signalDate": "2026-10-12",
-      "contentHash": "77e8755561e547d116a49a5c56d0e666425238db06112a711e792c5fb1a741a2"
+      "contentHash": "2e2d1fce84e3c47920bc2a7db236bfda9d7d923fa2a1012a9f718f3b4fc47b16"
     },
     {
       "signalDate": "2026-10-13",
-      "contentHash": "c96999da57a66a627e47176e0badea0c79cfd4886b01c0f421368da02cc80b6e"
+      "contentHash": "63c733979d2a6a80c42779c9973c80351a4139b73ca38f6f40dff49aafba177b"
     },
     {
       "signalDate": "2026-10-14",
-      "contentHash": "af8cd0e1a2f7d6a0e1b03fc2df929a8a46d0d523940ac5b50864e7d5fdbce476"
+      "contentHash": "5741c663f909eb0c8dd24915198d29ade039a004903806cbcd0780135bd8afef"
     },
     {
       "signalDate": "2026-10-15",
-      "contentHash": "42321eaeb034788fff81c1f3ca3d886168dfd26bc135d8f6172be95286166b55"
+      "contentHash": "d89522a51ea6655a2f7f1f347ee96df273a9da4242475a4cac2ba93d9a5aea84"
     },
     {
       "signalDate": "2026-10-16",
-      "contentHash": "9ee2b93dc870439df64ae1d73dac129c070f92508e801082d7ee3f99e6cc0dd3"
+      "contentHash": "adc46349c6a4f109196331e2479ae097ba0c662bd72cfb7203bdf2ab545b706d"
     },
     {
       "signalDate": "2026-10-19",
-      "contentHash": "99628de1d4a1a133f22adbad2cd4255ed9b54508312df0f40e06e77e7fe727f2"
+      "contentHash": "f2660dd78725891ceb90922c66d46fda55d09999a44260d406fe17744a8458a6"
     },
     {
       "signalDate": "2026-10-20",
-      "contentHash": "f219d68b6db0f905769d6be5c91c872fd3c353c339553d5725a1cabf4b174a9f"
+      "contentHash": "b133e9d491d73be76a5dc4aef9ce9fda312df205b3097a18e5ae70f51f4e99b5"
     },
     {
       "signalDate": "2026-10-21",
-      "contentHash": "1ffc7f6a3e7277e5abd0169a0f35938bf9d8e30ca5370feb6566a2d4c92fcf58"
+      "contentHash": "b4ac7296d233db78c433fe4d15a56b9fa9e36223f053e2a016b30962282c301b"
     },
     {
       "signalDate": "2026-10-22",
-      "contentHash": "396c7ffebc2c27883362b869b7650fa424269444ba822c5c828e60aa90a5e925"
+      "contentHash": "56d720075d1dd84f67f29620cc65add9d98f30764f491f5b43dca873475aceb5"
     },
     {
       "signalDate": "2026-10-23",
-      "contentHash": "2df4e3fcda64b017585085c6b4e12e80e96db67670a08a3de1a071786c150836"
+      "contentHash": "c25b3df2db0785508c5607aae514241e309aaece3a07282d43583de432fa3432"
     },
     {
       "signalDate": "2026-10-26",
-      "contentHash": "db8f02bb1a5fd7d333e9ae2d3bbca05a53245b7d9bb247c8c1da9775968575fd"
+      "contentHash": "e796969f42a97322e505879c869fdd51cb96dde07404a870b74d82f5efb05419"
     },
     {
       "signalDate": "2026-10-27",
-      "contentHash": "82110b8195a52f95708c39d55c5e044c8330a423029bcbb96033f6ace5653ede"
+      "contentHash": "f2dd209da97302a584a1cc0705bb67df4e829290bc653c450e7afa0d38ae419d"
     },
     {
       "signalDate": "2026-10-28",
-      "contentHash": "de19e2e72e93bdba57b1d1dc064d79319c0354bacbe81744e30d3a60b07ab0c7"
+      "contentHash": "17d50814a6a46ae78849f93710a43e4a0c1f7948ce2fb9ea48e82e69f2439d1e"
     },
     {
       "signalDate": "2026-10-29",
-      "contentHash": "bb490b48582d17d4e69ea1d40c45e9364f6e2b6202f230dbe5f3c8c8bc3af237"
+      "contentHash": "9d292d63edd899eb9927a4999707759faa499f94763cd8e734430d24c8402a75"
     },
     {
       "signalDate": "2026-10-30",
-      "contentHash": "4dc677ce9506341556eea9d9121ea9c7dfc35f4b6e8c19cee98a4eb9337519d2"
+      "contentHash": "4b76795d65882d2b6a94d37da4fd0c7dd3550cf1b49e739ce6257c9df342e7d6"
     },
     {
       "signalDate": "2026-11-02",
-      "contentHash": "f79d1b151847fd23530230101682cf5536f9db6d52e61efd9c2b6ac30390979a"
+      "contentHash": "8a3908d251fc01d941fe365ffafdd1e9fad0482abc1888f9dc7814f9f15cf1a2"
     },
     {
       "signalDate": "2026-11-03",
-      "contentHash": "7e400a4ac7ab8bb07c5bdc6c737716d752e1b1c3ced6988498278789730f3ced"
+      "contentHash": "b7becd40d7ae52b9ff0b397c16ca9529f8bc18283c1c39b219eb2c821461c7d1"
     },
     {
       "signalDate": "2026-11-04",
-      "contentHash": "b3ddd138410eb3f015fdbf4c83495bde86b37527278a611673742599ec46ad13"
+      "contentHash": "41e8abe3e2df64496321784addfbf54b8a9850930ba0b388769abcf78563ee4e"
     },
     {
       "signalDate": "2026-11-05",
-      "contentHash": "ee29526b273594af3b068037f684fd6ac6c0a370a8ea16e38fa2d09917923d69"
+      "contentHash": "d8ee3d5da307b4cd0714ae013ee33d1b4fe973f80dce1a392db78ba6fa351842"
     },
     {
       "signalDate": "2026-11-06",
-      "contentHash": "c19c85d024c96603870fd2fb0129a61b4a96571a3c6bbccbcdab5867e34a68b7"
+      "contentHash": "805caa47f8ab86d3c0f06921011eb5d34132f743e4e64bd4d863599f9ed9f4c2"
     },
     {
       "signalDate": "2026-11-09",
-      "contentHash": "a49c74d3b0992593852f11d2cd35c109abfbe95f65ccf50305f8c44269bbf1f0"
+      "contentHash": "ee8c7b7585266c077cd0a8a5adfc86284f593382d9a20b9d6158b6539e56af20"
     },
     {
       "signalDate": "2026-11-10",
-      "contentHash": "27a82bb2442598060e359b188d3776fc318792de4ac58393a0c62772bed8f6b7"
+      "contentHash": "2ac4c538988dd692a9a95632620be83b104790f2d5cb197e404776b01c980b57"
     },
     {
       "signalDate": "2026-11-11",
-      "contentHash": "1885667df151febf3ddc33308f4e8b55cb425e6200432fd6ec7d12800b7b46a8"
+      "contentHash": "8dc9bb995b5aaedd2c2ff848d5aeec1ca9ce289557e3a40210ea09f0ca64e5e8"
     },
     {
       "signalDate": "2026-11-12",
-      "contentHash": "14a5dc8cf922ab1c3cbeda554e4334a036df43ef633b19ffbcaac119512b860f"
+      "contentHash": "b045af7333d4ba4c49a86372587ce4c10335824c3f203a567868380c402b07e2"
     },
     {
       "signalDate": "2026-11-13",
-      "contentHash": "8213045d8aef87175fa1ce2ca0493583cc6a46a73afa2b7467e3ac57b6971c81"
+      "contentHash": "b24131c48e0aaba47c95a3e4b75d0cd245b34bdcb9e7b65e069a978cf6471d88"
     },
     {
       "signalDate": "2026-11-16",
-      "contentHash": "aa557f7f0b673114375e3d99133539464a583e5fab9e9b1b97116813a2a047c8"
+      "contentHash": "936a930ca8a7016ebd1bd81519f9791d7cb8d0432ba9067ad7714ddcc9d76e69"
     },
     {
       "signalDate": "2026-11-17",
-      "contentHash": "6a98b8cae6f66fc9e9de8c9cbf49d39f7de3fbbf743252af5a37f1acdd3ef4c0"
+      "contentHash": "d766455d797663d2ba1bc84cd5c3f781fc2957672aa323576a7aac642f5aa97f"
     },
     {
       "signalDate": "2026-11-18",
-      "contentHash": "7a263f43ce20096ade792bf09bcf5af2542e0bcdefc875edfe268ab21942541c"
+      "contentHash": "a07794c4d3a880a1f150fd24cc3a1932d160a1fc115e4527f68814b612c67ab2"
     },
     {
       "signalDate": "2026-11-19",
-      "contentHash": "b39be78f569a273eba369cecc9ca0d5acd692aa3c23d4067dad5eb37e315755f"
+      "contentHash": "9100895a395f227a3d8430a5f72a07869dc1eab3ba9b509037025cb1dab92348"
     },
     {
       "signalDate": "2026-11-20",
-      "contentHash": "7c77360362629bfb82cece8b6d85cb8d62e0cdba536ee5da3bb45b55bec66376"
+      "contentHash": "ddf614fef0b007da73ed83d563f00bcda0469064f6a00a0ec8494e1d57335bbf"
     },
     {
       "signalDate": "2026-11-23",
-      "contentHash": "f18b8482565cce9206ffb4e430879c2aeb8a89458fcc007b921839dadbe536eb"
+      "contentHash": "ad7ed2e1fc1e1c78cafcf3b0971c1b7940f4b84ad0c8ddf91d2a26aabaf2698a"
     },
     {
       "signalDate": "2026-11-24",
-      "contentHash": "a4ea1168366a29ef3cda2a058280ce7fbbb4a935b76e8543e6e6e485d98361f8"
+      "contentHash": "e8fabc3beccfa21a54e60f5b1686669eb6f8123f26f4ffa6c5052e1914c41453"
     },
     {
       "signalDate": "2026-11-25",
-      "contentHash": "adcbecc14ba5e51028f76e3ad3d400d177a76eef74957c411a315838ebd85342"
+      "contentHash": "dafdd6d88e4bae693e79ad13e90dfdb9ee8388097737b7e2b2de920a52b2b82c"
     },
     {
       "signalDate": "2026-11-26",
-      "contentHash": "92f96a9563fbe7dd6fd0c75a1f9bcf921d8b8d387769902523e22100eee9f43e"
+      "contentHash": "607e62ed362aa3503b3f50d3934aae17bdb0d56dea6123f9699f8db13e047793"
     },
     {
       "signalDate": "2026-11-27",
-      "contentHash": "f75f2b93eb647d0fe7b688729b43486de91190ebe6df03e188d58b15379a46f9"
+      "contentHash": "ff34e38efa168d4301c4fcf8ab0827b5ba64de74c25ec0f93c2547e8453d9d3e"
     },
     {
       "signalDate": "2026-11-30",
-      "contentHash": "dc3930e49ea2d9f647b4b907bb6b306d229f18136fe83649067602cc36031616"
+      "contentHash": "15ef61e9ad3a1b4693bfbf46ec347b573e1cc1dbca6af35d7c32548226057992"
+    },
+    {
+      "signalDate": "2026-12-01",
+      "contentHash": "316fea854772d40e62d1589bec5455f96030681cf7b96dde99999fc8b354ad3b"
     }
   ],
-  "contentHash": "ed749f203e4fed0841b138804d50f73b38fcc828c97c7c9dc6807515fb3a61cc"
+  "contentHash": "a15e505f4ade52d222364c88a550e029c80c1d0d00f810fcff8468d136550b56"
 }
