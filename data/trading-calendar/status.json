@@ -551,6 +551,17 @@
       "marketAnalysisSnapshot": "created",
       "intradayMarketSeed": "created",
       "checkedAt": "2026-12-04T04:19:13.130Z"
+    },
+    "2026-12-04": {
+      "status": "tradingDay",
+      "observedBasDt": "2026-12-04",
+      "modelSnapshot": "created",
+      "marketPriceLedger": "created",
+      "reason": null,
+      "universeArchive": "created",
+      "marketAnalysisSnapshot": "created",
+      "intradayMarketSeed": "created",
+      "checkedAt": "2026-12-07T04:18:55.314Z"
     }
   }
 }
