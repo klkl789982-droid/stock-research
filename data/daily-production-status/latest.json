@@ -10,8 +10,8 @@
   "freshnessStatus": "unavailable",
   "freshnessReason": "LATEST_PROBE_HTTP_400",
   "runStatus": "FAILED",
-  "updatedAt": "2026-12-16T15:33:05.859Z",
-  "lastAttemptAt": "2026-12-16T15:33:05.859Z",
+  "updatedAt": "2026-12-16T15:41:13.612Z",
+  "lastAttemptAt": "2026-12-16T15:41:13.612Z",
   "lastAutomaticRunAt": "2026-12-16T15:33:05.859Z",
   "lastSuccessAt": "2026-12-07T04:19:07.636Z",
   "lastOfficialEodDate": null,
@@ -22,14 +22,14 @@
   "sourceStatus": "UNAVAILABLE",
   "lagTradingDays": 0,
   "recentFailureReason": "LATEST_PROBE_HTTP_400",
-  "lastFailureAt": "2026-12-16T15:33:05.859Z",
+  "lastFailureAt": "2026-12-16T15:41:13.612Z",
   "lastRecordedFailure": {
     "reason": "LATEST_PROBE_HTTP_400",
-    "at": "2026-12-16T15:33:05.859Z"
+    "at": "2026-12-16T15:41:13.612Z"
   },
   "publishedReferenceDate": "2026-12-04",
   "publicationStatus": "lastGoodPreserved",
-  "trigger": "schedule",
+  "trigger": "workflow_dispatch",
   "sourceEvidence": [],
-  "contentHash": "92327c55d8adadaf8304c3f5b84b0b1d93a4a75069491ab24d1fe039df433516"
+  "contentHash": "f1dec8e57d58167fd227bab92e3f0e8235febc3ee3aaf47201b4472e637e9ae3"
 }
